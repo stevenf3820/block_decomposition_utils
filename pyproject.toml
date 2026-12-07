@@ -1,0 +1,14 @@
+[project]
+name = "block-decomposition-utils"
+version = "0.1.0"
+description = "Partition a sequence into fixed-size blocks so that bulk range updates can be applied to whole blocks instead of individual elements."
+requires-python = ">=3.10"
+dependencies = []
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
